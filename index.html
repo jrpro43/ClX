@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ClowAi</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+
+<div class="logoBox">
+<img src="https://i.postimg.cc/Wb8c2DFr/file-00000000974071f58a753a2f8b810e7c.png">
+<span>ClowAi</span>
+</div>
+
+<button class="menuBtn" onclick="toggleMenu()">☰</button>
+
+</div>
+
+<!-- SIDE MENU -->
+<div id="sideMenu">
+
+<button onclick="newChat()">New Chat</button>
+<button onclick="clearChat()">Clear Chat</button>
+
+<div id="chatList"></div>
+
+</div>
+
+<!-- CHAT -->
+<div id="chat"></div>
+
+<!-- INPUT -->
+<div class="bottom">
+
+<input type="file" id="fileInput" hidden>
+<input type="file" id="imgInput" hidden accept="image/*">
+
+<button onclick="document.getElementById('fileInput').click()">📎</button>
+<button onclick="document.getElementById('imgInput').click()">🖼</button>
+
+<textarea id="message" rows="1" placeholder="Message ClowAi..."></textarea>
+
+<button onclick="sendMessage()">➤</button>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html> 
